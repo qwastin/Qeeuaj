@@ -1,0 +1,36 @@
+# Файлы с секретами
+.env
+.env.local
+.env.*.local
+
+# Данные пользователей
+user_data.json
+banned_data.json
+
+# Логи и отчёты
+*.log
+report_*.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.so
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Токены и ключи
+*_token*
+*_key*
+*_secret*
